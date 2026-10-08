@@ -10,7 +10,8 @@ Independent researcher, sound artist, and curator working at the intersection of
 - Curating & running operations for the **Music Hub** at Devcon 8 Mumbai (Nov 4–5)
 - Performing **DIFFUSION Opera** — a 5-act autoethnographic sound work on ZK privacy and biometric resistance
 - Speaking at **Agentic Hub** / **Creative Hub**, Devcon 8
-- Developing a book on biometric sovereignty and ZK privacy (in discussion with Ad Marginem)
+- Developing Hero's Scores — a new work on health datasets x composing.
+- Writing a book on biometric sovereignty and ZK privacy in the surveillance age.
 
 ## Background
 - Recall Labs founding team
