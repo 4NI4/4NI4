@@ -2,17 +2,26 @@
 layout: two-column
 ---
 
-# Hello, world!
+# Ania Shestakova (4ni4)
 
-## About Me
-- 👋 I'm 4ni4. Product and DevX (bg in DevRel)
-- 🎉 prev: 0xhoneyjar.xyz, Textile.io, Tablalnd.xyz
-- 🧐 I'm mostly using this acc to lurk.
+Independent researcher, sound artist, and curator working at the intersection of ZK privacy, biometric sovereignty, and agentic networks.
 
-## Currently Learning
-- 🤖 Currently learning ML. Uni Curi contributor 
-- 🎓 Taking HarvardX course "Introduction to Probability"
-- ✍️ Writing about DevRel, DevEdu, and web3 here: https://hackmd.io/@4ni4/
+## Current
+- Curating & running operations for the **Music Hub** at Devcon 8 Mumbai (Nov 4–5)
+- Performing **DIFFUSION Opera** — a 5-act autoethnographic sound work on ZK privacy and biometric resistance
+- Speaking at **Agentic Hub** / **Creative Hub**, Devcon 8
+- Developing a book on biometric sovereignty and ZK privacy (in discussion with Ad Marginem)
+
+## Background
+- Recall Labs founding team
+- Indie DevEdu
+- Artist in the Ludwig Collection (shown alongside Andy Warhol)
+- Contributor, Uni Curie research
+
+## Links
+- DIFFUSION Opera: https://soundcloud.com/ania-shestakova/diffusion-act-i-just-a-girl
+- Links: https://linktr.ee/4ni4
+- Writing: https://hackmd.io/@4ni4/
 
 <!---
 4NI4/4NI4 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
