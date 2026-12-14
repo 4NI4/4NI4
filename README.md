@@ -1,30 +1,22 @@
----
-layout: two-column
----
+### Ania Shestakova (4ni4)
 
-# Ania Shestakova (4ni4)
+**Independent AI, ZK & Computational Biology Researcher** · Sound Artist & Curator  
+Working at the intersection of agentic systems, cryptographic verification, somatic data, and multichannel sound.
 
-Independent researcher, sound artist, and curator working at the intersection of ZK privacy, biometric sovereignty, and agentic networks.
+#### Current
+- **Independent R&D:** PopuLoRA, Zero-Knowledge systems, and RL pathfinding on Cayley graphs
+- **Writing & Research:** Preprints on AI systems (*Algorithmic Inheritance*, *The Behavioral API*, *PopuLoRA*) and a book on body, voice, and physical space in the age of AI agents
+- **Hero's Scores:** Interactive spatial sound installation and custom sensor hardware translating biometric datasets into musical scores
+- **DIFFUSION Opera:** Live analog synthesizer opera and sound sculpture (Moog Matriarch + voice)
 
-## Current
-- Curating & running operations for the **Music Hub** at Devcon 8 Mumbai (Nov 4–5)
-- Performing **DIFFUSION Opera** — a 5-act autoethnographic sound work on ZK privacy and biometric resistance
-- Speaking at **Agentic Hub** / **Creative Hub**, Devcon 8
-- Developing Hero's Scores — a new work on health datasets x composing.
-- Writing a book on biometric sovereignty and ZK privacy in the surveillance age.
+#### Background
+- **Independent AI, Product & DevRel** (2021–2025) — technical curricula, developer demos, talks, and product work for AI/dev startups (incl. Vapi AI)
+- **Recall Labs / Tableland** — co-founder, decentralized AI & data infrastructure (0 → $30M Series A)
+- **Research & Teaching** — Contributor, Uni Curie research; former lecturer at Academy of Fine Arts Vienna, HSE, and Rodchenko School
+- **Art** — Permanent collection of MUMOK / Ludwig Collection [shown alongside Andy Warhol & Marina Abramović] (https://www.mumok.at/en/exhibitions/collaborations)
 
-## Background
-- Recall Labs founding team
-- Indie DevEdu
-- Artist in the Ludwig Collection (shown alongside Andy Warhol)
-- Contributor, Uni Curie research
-
-## Links
-- DIFFUSION Opera: https://soundcloud.com/ania-shestakova/diffusion-act-i-just-a-girl
-- Links: https://linktr.ee/4ni4
-- Writing: https://hackmd.io/@4ni4/
-
-<!---
-4NI4/4NI4 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+#### Links
+- Portfolio: [4ni4.vercel.app](https://4ni4.vercel.app)
+- Writing: [hackmd.io/@4ni4](https://hackmd.io/@4ni4/) · DOI 10.5281/zenodo.24636774 · ORCID: 0009-0008-5240-9429
+- Sound: [DIFFUSION Opera on SoundCloud](https://soundcloud.com/ania-shestakova/diffusion-act-i-just-a-girl)
+- All links: [linktr.ee/4ni4](https://linktr.ee/4ni4)
