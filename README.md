@@ -5,7 +5,7 @@ Working at the intersection of agentic systems, cryptographic verification, soma
 
 #### Current
 - **Independent R&D:** PopuLoRA, Zero-Knowledge systems, and RL pathfinding on Cayley graphs
-- **Writing & Research:** Preprints on AI systems (*Algorithmic Inheritance*, *The Behavioral API*, *PopuLoRA*) and a book on body, voice, and physical space in the age of AI agents
+- **Writing & Research:** Preprints on AI systems (*Algorithmic Inheritance*, *The Behavioral API*, *PopuLoRA*) and the book *Null Economy* — on the aesthetics of the blob, algorithmic extraction, and somatic sovereignty
 - **Hero's Scores:** Interactive spatial sound installation and custom sensor hardware translating biometric datasets into musical scores
 - **DIFFUSION Opera:** Live analog synthesizer opera and sound sculpture (Moog Matriarch + voice)
 
